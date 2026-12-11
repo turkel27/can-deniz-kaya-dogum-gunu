@@ -36,12 +36,12 @@ const FOTOGRAFLAR = [
 // Çevrilen kartlarda görünecek sebepler (emoji = kartın ön yüzü)
 const SEBEPLER = [
   { emoji: "😄", metin: "emojiler için üzgünüm sadece bunları bulabildim" },
-  { emoji: "🤗", metin: "Her zaman yanımızda olduğun için" },
-  { emoji: "❤️", metin: "Aşkı bulabilmen dileğiyle" },
-  { emoji: "🏃‍♂️", metin: "Runnersta bol bol koşacağın bir sene seni bekliyor" },
-  { emoji: "💙", metin: "Kalbin kocaman, herkese yer var" },
-  { emoji: "😎", metin: "Sen Yasin Öztekin misin?" },
-  { emoji: "🙌", metin: "HAY YAŞA BE" },
+  { emoji: "🤗", metin: "Dus'ta ilk 10a girdiğin bir yaşın olsun" },
+  { emoji: "❤️", metin: "Dus ilk 10 olmazsa da bol bol tus teşvikiye olsun" },
+  { emoji: "🏃‍♂️", metin: "Bolca business yapacağın bir sene olsun" },
+  { emoji: "💙", metin: "Avrupa tatillerin olsun" },
+  { emoji: "😎", metin: "Dizi film teklifi alacaksın sanırım???" },
+ 
 ];
 
 // Şans kurabiyesinden çıkacak rastgele dilekler (yeni yaş dilekleri)
