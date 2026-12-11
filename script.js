@@ -22,15 +22,15 @@ Yeni yaşında yüzünden gülümsemen hiç eksik olmasın, tüm hayallerin bir 
    - İstersen tarih ve yazı da ekleyebilirsin: { src: "photos/1.jpg", tarih: "12.06.2023", yazi: "..." }
      Eklemezsen fotoğrafın altında hiçbir şey görünmez */
 const FOTOGRAFLAR = [
-  { src: "photos/1.jpg" },
-  { src: "photos/2.jpg" },
-  { src: "photos/3.jpg" },
-  { src: "photos/4.jpg" },
-  { src: "photos/5.jpg" },
-  { src: "photos/6.jpg" },
-  { src: "photos/7.jpg" },
-  { src: "photos/8.jpg" },
-  { src: "photos/9.jpg", yazi: "Daha nice yıllara 💙" },
+  { src: "photos/photos1.jpg" },
+  { src: "photos/photos2.jpg" },
+  { src: "photos/photos3.jpg" },
+  { src: "photos/photos4.jpg" },
+  { src: "photos/photos5.jpg" },
+  { src: "photos/photos6.jpg" },
+  { src: "photos/photos7.jpg" },
+  { src: "photos/photos8.jpg" },
+  { src: "photos/photos9.jpg", yazi: "Daha nice yıllara 💙" },
 ];
 
 // Çevrilen kartlarda görünecek sebepler (emoji = kartın ön yüzü)
